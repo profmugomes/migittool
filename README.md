@@ -1,5 +1,8 @@
 # MiGitTool
 
+> [!NOTE]
+> This repository has been migrated to Codeberg, please see: https://codeberg.org/bluice/migittool
+
 Software para importar repositório do GitHub, ideal para quem usa chave GPG ou SSH.
 
 ## Informação
